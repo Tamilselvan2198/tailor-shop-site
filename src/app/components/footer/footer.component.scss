@@ -1,0 +1,69 @@
+.footer {
+  background: #1a1a2e;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 60px 0 20px;
+
+  .footer-brand {
+    color: #f5c842;
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .footer-text {
+    margin: 15px 0;
+    line-height: 1.8;
+  }
+
+  .social-link {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+
+  h5 {
+    color: white;
+    margin-bottom: 15px;
+    font-weight: 600;
+  }
+
+  .footer-links,
+  .footer-contact,
+  .footer-hours {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 10px;
+
+      a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #f5c842;
+        }
+      }
+    }
+  }
+
+  hr {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 30px 0;
+  }
+
+  .footer-bottom {
+    text-align: center;
+
+    p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+  }
+}
